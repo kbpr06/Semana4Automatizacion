@@ -11,8 +11,11 @@ Automatizar una tarea simple en un navegador web utilizando Selenium, permitiend
 ⚙️ Tecnologías utilizadas
 
 Python 3.14
+
 Selenium
+
 Google Chrome
+
 ChromeDriver
 
 🚀 Funcionamiento
@@ -20,15 +23,21 @@ ChromeDriver
 El script realiza las siguientes acciones:
 
 Abre el navegador Google Chrome
+
 Accede a la página de Google
+
 Escribe "Selenium con Python" en la barra de búsqueda
+
 Espera unos segundos
+
 Cierra el navegador automáticamente
 
 📂 Estructura del proyecto
 
 automatizacion_selenium.py → Script principal de automatización
+
 chromedriver.exe → Controlador para automatizar Google Chrome
+
 Video de ejecución → Evidencia del funcionamiento del script
 
 ▶️ Cómo ejecutar
@@ -38,7 +47,9 @@ Instalar Python
 Instalar Selenium:
 
 pip install selenium
+
 Descargar ChromeDriver compatible con tu versión de Chrome
+
 Ubicar el archivo chromedriver.exe en la misma carpeta del script
 
 Ejecutar:
